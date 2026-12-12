@@ -5,7 +5,7 @@ Pendo Street Care Community Foundation supports vulnerable children and young pe
 
 Website: https://simonrajabstar.github.io/pendo-street-care/
 
-Contact: [your email address] · WhatsApp [your number]
+Contact: pendostreetcarefoundation@gmail.com
 
 This repository holds the code for our website. Anyone is welcome to look at how it is built, for example to compare it with their own project.
 
