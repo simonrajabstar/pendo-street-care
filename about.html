@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Pendo Street Care Community Foundation</title>
+  <meta name="description" content="Who Pendo Street Care is, why it exists, what it believes and the people behind it.">
+  <script>
+    // apply the saved theme before the page paints, so it doesn't flash
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) { try { t = JSON.parse(window.name).theme; } catch (e) {} }
+      if (location.protocol === "file:") {
+        var q = /[?&]theme=(dark|light)/.exec(location.search);
+        if (q) t = q[1];
+      }
+      if (t === "dark") document.documentElement.dataset.theme = "dark";
+    })();
+  </script>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="band"></div>
+  <header class="site">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="">
+        <span>Pendo Street Care Community Foundation</span>
+      </a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html" data-en="Home" data-sw="Nyumbani">Home</a>
+        <a href="about.html" aria-current="page" data-en="About" data-sw="Kuhusu">About</a>
+        <a href="programs.html" data-en="Our work" data-sw="Kazi yetu">Our work</a>
+        <a href="where-we-serve.html" data-en="Where we serve" data-sw="Tunakohudumu">Where we serve</a>
+        <a href="updates.html" data-en="Updates" data-sw="Habari">Updates</a>
+        <a href="get-involved.html" data-en="Get involved" data-sw="Jiunge nasi">Get involved</a>
+        <a href="give.html" data-en="Give" data-sw="Changia">Give</a>
+        <a href="contact.html" data-en="Contact" data-sw="Mawasiliano">Contact</a>
+        <span class="tools">
+          <button class="lang" id="lang" type="button" aria-label="Switch language">SW</button>
+          <button class="theme" id="theme" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2.5c.9 3.2 5.5 5.2 5.5 9.9a5.5 5.5 0 0 1-11 0c0-2.2 1.1-3.7 2.3-4.8.3 1.3 1 2.1 2.1 2.4-.3-2.6.3-5.4 1.1-7.5z"/></svg>
+          </button>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap">
+      <h1 data-en="About us" data-sw="Kuhusu sisi">About us</h1>
+      <p class="lead">Pendo means love, and love is at the heart of everything we do. Our journey began in early 2018 and is taking shape step by step, as a platform to share love and hope with children and youth in difficult family situations.</p>
+
+      <figure class="feature">
+        <img src="assets/outreach-team.jpg" alt="Two women and a man at the door of a tin-walled building with children around them" loading="lazy">
+        <figcaption>The team on an outreach, May&ndash;August 2025.</figcaption>
+      </figure>
+
+      <blockquote class="verse">
+        <p>&ldquo;My little children, let us not love in word, neither in tongue; but in deed and in truth.&rdquo;</p>
+        <cite>1 John 3:18 (KJV)</cite>
+      </blockquote>
+
+      <h2 data-en="Why Pendo exists" data-sw="Kwa nini Pendo ipo">Why Pendo exists</h2>
+      <p>Pendo exists because every child deserves to be loved, protected and given a chance in life. No child should have to face hardship, abuse, homelessness or hopelessness alone. We stand alongside the most vulnerable children, reminding them that they matter, that they are not forgotten and that their future can be different.</p>
+
+      <div class="grid">
+        <div class="panel">
+          <h3 data-en="Vision" data-sw="Maono">Vision</h3>
+          <p>A world where every child is safe, loved, valued and given the opportunity to reach their full potential.</p>
+        </div>
+        <div class="panel">
+          <h3 data-en="Mission" data-sw="Dhamira">Mission</h3>
+          <p>To support vulnerable children through protection, education, rehabilitation and long-term care, helping them move towards a life of dignity, stability and hope.</p>
+        </div>
+        <div class="panel">
+          <h3 data-en="Our belief" data-sw="Tunachoamini">Our belief</h3>
+          <p>Every child matters and deserves to be seen, heard and loved. Love is more than words: it is shown through action, commitment and the willingness to walk alongside those who need it most.</p>
+        </div>
+      </div>
+
+      <h2 data-en="Our goals" data-sw="Malengo yetu">Our goals</h2>
+      <div class="grid">
+        <div class="panel"><h3>Safety and protection</h3><p>Help vulnerable children find a safe environment where they can begin to heal and rebuild their lives.</p></div>
+        <div class="panel"><h3>Support education</h3><p>Give children access to schooling and the chance to develop their abilities and pursue their dreams.</p></div>
+        <div class="panel"><h3>Healing and recovery</h3><p>Support children who have experienced trauma, abuse, neglect or substance abuse through rehabilitation and long-term care.</p></div>
+        <div class="panel"><h3>Dignity and self-worth</h3><p>Help every child understand that they are valuable, loved and worthy of a future.</p></div>
+        <div class="panel"><h3>Long-term relationships</h3><p>Walk alongside children throughout their journey, with consistent care, encouragement and support.</p></div>
+        <div class="panel"><h3>Opportunities for the future</h3><p>Empower children and young people to become healthy, independent and hopeful.</p></div>
+      </div>
+
+      <h2 data-en="Our values" data-sw="Maadili yetu">Our values</h2>
+      <div class="grid">
+        <div class="panel"><h3 data-en="Love" data-sw="Upendo">Love</h3><p>Love is the foundation of everything we do. Every child deserves unconditional love, compassion and care.</p></div>
+        <div class="panel"><h3 data-en="Dignity" data-sw="Heshima">Dignity</h3><p>Every child has value and deserves to be treated with respect, whatever their background or circumstances.</p></div>
+        <div class="panel"><h3 data-en="Hope" data-sw="Tumaini">Hope</h3><p>Every child deserves the opportunity to dream and build a brighter future.</p></div>
+        <div class="panel"><h3 data-en="Commitment" data-sw="Kujitoa">Commitment</h3><p>We believe in long-term relationships and consistency, walking alongside children throughout their journey.</p></div>
+        <div class="panel"><h3 data-en="Empowerment" data-sw="Uwezeshaji">Empowerment</h3><p>We want to equip children with education, support and opportunities to shape their own future.</p></div>
+      </div>
+
+      <h2 data-en="Our approach" data-sw="Njia yetu">Our approach</h2>
+      <p>We believe in a holistic, child-centred approach. We do not only respond to immediate needs. We want to understand each child&rsquo;s circumstances and support their journey towards recovery and a more stable life. Lasting change takes time, relationships and commitment. <a href="programs.html">See our work</a>.</p>
+
+      <h2 data-en="Our team" data-sw="Timu yetu">Our team</h2>
+      <div class="team">
+        <figure>
+          <img src="assets/team-3.jpg" alt="Halvor Flottorp, founder" loading="lazy">
+          <figcaption><strong>Halvor Flottorp</strong><br>Founder</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/team-2.jpg" alt="James Muli, co-founder" loading="lazy">
+          <figcaption><strong>James Muli</strong><br>Co-founder</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/team-1.jpg" alt="Nicholas Ouma, co-founder" loading="lazy">
+          <figcaption><strong>Nicholas Ouma</strong><br>Co-founder</figcaption>
+        </figure>
+      </div>
+
+      <h2 data-en="Partners" data-sw="Washirika">Partners</h2>
+      <p>Pendo Street Care works in partnership with Pendo Finland.</p>
+    </section>
+  </main>
+
+  <div class="band"></div>
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot-brand">
+        <strong>Pendo Street Care Community Foundation</strong>
+        <p>Working along the coast of Kenya</p>
+        <p class="proverb" data-en="Pendo &ndash; Love That Gives Hope" data-sw="Pendo &ndash; Upendo Unaoleta Tumaini">Pendo &ndash; Love That Gives Hope</p>
+      </div>
+      <div class="foot-col">
+        <h3 data-en="Contact" data-sw="Mawasiliano">Contact</h3>
+        <ul>
+          <li><a href="mailto:pendostreetcarefoundation@gmail.com">pendostreetcarefoundation@gmail.com</a></li>
+          <li><a href="https://wa.me/254753823472" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 data-en="Explore" data-sw="Gundua">Explore</h3>
+        <ul class="two">
+          <li><a href="index.html" data-en="Home" data-sw="Nyumbani">Home</a></li>
+          <li><a href="about.html" data-en="About" data-sw="Kuhusu">About</a></li>
+          <li><a href="programs.html" data-en="Our work" data-sw="Kazi yetu">Our work</a></li>
+          <li><a href="where-we-serve.html" data-en="Where we serve" data-sw="Tunakohudumu">Where we serve</a></li>
+          <li><a href="updates.html" data-en="Updates" data-sw="Habari">Updates</a></li>
+          <li><a href="get-involved.html" data-en="Get involved" data-sw="Jiunge nasi">Get involved</a></li>
+          <li><a href="give.html" data-en="Give" data-sw="Changia">Give</a></li>
+          <li><a href="contact.html" data-en="Contact" data-sw="Mawasiliano">Contact</a></li>
+        </ul>
+      </div>
+      <p class="copy">&copy; 2026 Pendo Street Care Community Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

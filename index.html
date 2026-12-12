@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Pendo Street Care Community Foundation</title>
+  <meta name="description" content="Pendo Street Care: love that gives hope to vulnerable children and young people along the coast of Kenya.">
+  <script>
+    // apply the saved theme before the page paints, so it doesn't flash
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) { try { t = JSON.parse(window.name).theme; } catch (e) {} }
+      if (location.protocol === "file:") {
+        var q = /[?&]theme=(dark|light)/.exec(location.search);
+        if (q) t = q[1];
+      }
+      if (t === "dark") document.documentElement.dataset.theme = "dark";
+    })();
+  </script>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="band"></div>
+  <header class="site">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="">
+        <span>Pendo Street Care Community Foundation</span>
+      </a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html" aria-current="page" data-en="Home" data-sw="Nyumbani">Home</a>
+        <a href="about.html" data-en="About" data-sw="Kuhusu">About</a>
+        <a href="programs.html" data-en="Our work" data-sw="Kazi yetu">Our work</a>
+        <a href="where-we-serve.html" data-en="Where we serve" data-sw="Tunakohudumu">Where we serve</a>
+        <a href="updates.html" data-en="Updates" data-sw="Habari">Updates</a>
+        <a href="get-involved.html" data-en="Get involved" data-sw="Jiunge nasi">Get involved</a>
+        <a href="give.html" data-en="Give" data-sw="Changia">Give</a>
+        <a href="contact.html" data-en="Contact" data-sw="Mawasiliano">Contact</a>
+        <span class="tools">
+          <button class="lang" id="lang" type="button" aria-label="Switch language">SW</button>
+          <button class="theme" id="theme" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2.5c.9 3.2 5.5 5.2 5.5 9.9a5.5 5.5 0 0 1-11 0c0-2.2 1.1-3.7 2.3-4.8.3 1.3 1 2.1 2.1 2.4-.3-2.6.3-5.4 1.1-7.5z"/></svg>
+          </button>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="proverb" data-en="Love That Gives Hope" data-sw="Upendo Unaoleta Tumaini">Love That Gives Hope</p>
+        <h1 data-en="Every child deserves to be loved, protected and given a chance in life."
+            data-sw="Kila mtoto anastahili kupendwa, kulindwa na kupewa nafasi maishani.">Every child deserves to be loved, protected and given a chance in life.</h1>
+        <p data-en="Pendo means love. We stand alongside vulnerable children and young people along the coast of Kenya, with protection, education and long-term care."
+           data-sw="Pendo inamaanisha upendo. Tunasimama pamoja na watoto na vijana walio hatarini kando ya pwani ya Kenya, kwa ulinzi, elimu na malezi ya muda mrefu.">Pendo means love. We stand alongside vulnerable children and young people along the coast of Kenya, with protection, education and long-term care.</p>
+        <div class="actions">
+          <a class="btn alt" href="updates.html#pray" data-en="Pray" data-sw="Ombea">Pray</a>
+          <a class="btn ghost" href="give.html" data-en="Give" data-sw="Changia">Give</a>
+          <a class="btn ghost" href="get-involved.html" data-en="Volunteer" data-sw="Jitolee">Volunteer</a>
+          <a class="btn ghost" href="about.html" data-en="Our story" data-sw="Hadithi yetu">Our story</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="photo" data-src="assets/road.jpg" data-alt="A narrow cobbled street lined with old balconied buildings"></div>
+      <div class="photo" data-src="assets/children-tree.jpg" data-alt="Children sitting under a tree with their hands raised"></div>
+      <div class="photo" data-src="assets/distribution.jpg" data-alt="Boxes of biscuits and sweets with children sitting under a tree"></div>
+    </div>
+
+    <section class="wrap">
+      <h2 data-en="Who we are" data-sw="Sisi ni nani">Who we are</h2>
+      <p class="lead">Pendo means love. Our journey began in early 2018 and has been taking shape step by step, as a platform to share love and hope with children and youth in difficult family situations.</p>
+      <p>We work along the coast of Kenya, among children and families who are carrying more than they should. In our recent outreaches that has meant sharing meals and clothing, sharing the gospel with children, and visiting them at school and at home.</p>
+      <p>We are still growing, and we would rather grow slowly and do it well. From January 2027 we begin sponsoring children in school, starting with two chosen for the beginning of the year, and more will follow. We do not have an office yet: our work happens where the children are. <a href="programs.html#first-children">Meet the first children</a>.</p>
+      <div class="grid">
+        <div class="panel">
+          <h3 data-en="Pray" data-sw="Ombea">Pray</h3>
+          <p>Pray for the whole of Pendo: the children and families we meet on the coast, the team, and a journey that is still taking shape.</p>
+          <a href="updates.html#pray" data-en="Prayer requests" data-sw="Maombi">Prayer requests</a>
+        </div>
+        <div class="panel">
+          <h3 data-en="Give" data-sw="Changia">Give</h3>
+          <p>Your gift reaches children across the coast: a meal, clothes for a family, a place in school, a visit at home.</p>
+          <a href="give.html" data-en="Support Pendo" data-sw="Saidia Pendo">Support Pendo</a>
+        </div>
+        <div class="panel">
+          <h3 data-en="Serve" data-sw="Tumikia">Serve</h3>
+          <p>Volunteer, partner with us, or pray from where you are. There is a place for you in this work.</p>
+          <a href="get-involved.html" data-en="Get involved" data-sw="Jiunge nasi">Get involved</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2 data-en="What we believe" data-sw="Tunachoamini">What we believe</h2>
+      <div class="pillars">
+        <div><h3 data-en="Love" data-sw="Upendo">Love</h3><p>Every child deserves to be loved.</p></div>
+        <div><h3 data-en="Dignity" data-sw="Heshima">Dignity</h3><p>Every child deserves to be seen and valued.</p></div>
+        <div><h3 data-en="Hope" data-sw="Tumaini">Hope</h3><p>Every child deserves a chance for a better future.</p></div>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="wrap">
+        <p>We don&rsquo;t just want to help children survive. We want to help them heal, grow and discover that they have a future worth dreaming about.</p>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap">
+        <h2 data-en="Be part of this work on the coast of Kenya" data-sw="Shiriki kazi hii kwenye pwani ya Kenya">Be part of this work on the coast of Kenya</h2>
+        <div class="actions">
+          <a class="btn alt" href="updates.html#pray" data-en="Pray" data-sw="Ombea">Pray</a>
+          <a class="btn alt" href="give.html" data-en="Give" data-sw="Changia">Give</a>
+          <a class="btn alt" href="get-involved.html" data-en="Serve" data-sw="Tumikia">Serve</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="band"></div>
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot-brand">
+        <strong>Pendo Street Care Community Foundation</strong>
+        <p>Working along the coast of Kenya</p>
+        <p class="proverb" data-en="Pendo &ndash; Love That Gives Hope" data-sw="Pendo &ndash; Upendo Unaoleta Tumaini">Pendo &ndash; Love That Gives Hope</p>
+      </div>
+      <div class="foot-col">
+        <h3 data-en="Contact" data-sw="Mawasiliano">Contact</h3>
+        <ul>
+          <li><a href="mailto:pendostreetcarefoundation@gmail.com">pendostreetcarefoundation@gmail.com</a></li>
+          <li><a href="https://wa.me/254753823472" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 data-en="Explore" data-sw="Gundua">Explore</h3>
+        <ul class="two">
+          <li><a href="index.html" data-en="Home" data-sw="Nyumbani">Home</a></li>
+          <li><a href="about.html" data-en="About" data-sw="Kuhusu">About</a></li>
+          <li><a href="programs.html" data-en="Our work" data-sw="Kazi yetu">Our work</a></li>
+          <li><a href="where-we-serve.html" data-en="Where we serve" data-sw="Tunakohudumu">Where we serve</a></li>
+          <li><a href="updates.html" data-en="Updates" data-sw="Habari">Updates</a></li>
+          <li><a href="get-involved.html" data-en="Get involved" data-sw="Jiunge nasi">Get involved</a></li>
+          <li><a href="give.html" data-en="Give" data-sw="Changia">Give</a></li>
+          <li><a href="contact.html" data-en="Contact" data-sw="Mawasiliano">Contact</a></li>
+        </ul>
+      </div>
+      <p class="copy">&copy; 2026 Pendo Street Care Community Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
